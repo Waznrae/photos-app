@@ -1,8 +1,8 @@
 {
- "versionCode": 5,
- "versionName": "1.4",
- "apk": "Photos-1.4.apk",
- "sha256": "3a48461483d1426678bbdd4ff28d3c56f29e95c545b976fc40bcf23c523fd56e",
- "size": 43545159,
- "notes": "New editing: Portrait light and blur, tap to remove, Extend, Reframe, Live Photo effects and slow motion."
+ "versionCode": 6,
+ "versionName": "1.5",
+ "apk": "Photos-1.5.apk",
+ "sha256": "d4399d2354be2f4b10efe1b11ba6552bb3a8a322ca992a426e148ac086c5b222",
+ "size": 43576145,
+ "notes": "New: group people by face, free up space, collages, home screen widgets and smaller copies for sharing."
 }
