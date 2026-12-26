@@ -1,8 +1,8 @@
 {
- "versionCode": 3,
- "versionName": "1.2",
- "apk": "Photos-1.2.apk",
- "sha256": "1c80f8d37902eaa4127af38087ad068ade84a1e593ddd19e755a8d33cc27934c",
- "size": 30578607,
- "notes": "Photos in the right order, quick scrolling and in-app updates."
+ "versionCode": 4,
+ "versionName": "1.3",
+ "apk": "Photos-1.3.apk",
+ "sha256": "5dc450e2298b1c9f3c59e3becff7c8141042e11485ff89e3cf670398c3fd0735",
+ "size": 43529942,
+ "notes": "Search by describing a photo, Make live, a smaller View button, and updates that stay in Settings."
 }
