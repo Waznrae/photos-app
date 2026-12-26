@@ -1,8 +1,8 @@
 {
- "versionCode": 4,
- "versionName": "1.3",
- "apk": "Photos-1.3.apk",
- "sha256": "5dc450e2298b1c9f3c59e3becff7c8141042e11485ff89e3cf670398c3fd0735",
- "size": 43529942,
- "notes": "Search by describing a photo, Make live, a smaller View button, and updates that stay in Settings."
+ "versionCode": 5,
+ "versionName": "1.4",
+ "apk": "Photos-1.4.apk",
+ "sha256": "3a48461483d1426678bbdd4ff28d3c56f29e95c545b976fc40bcf23c523fd56e",
+ "size": 43545159,
+ "notes": "New editing: Portrait light and blur, tap to remove, Extend, Reframe, Live Photo effects and slow motion."
 }
